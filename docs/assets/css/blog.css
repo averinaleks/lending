@@ -16,10 +16,14 @@
 .journal-date{margin:28px 0 0;font-size:.83rem;color:#65565f}
 .journal-index-heading h1{font-size:clamp(5rem,9vw,9.6rem);color:var(--wine);font-style:italic}
 .journal-list{padding:0 7vw clamp(64px,8vw,120px)}
+#gore-i-utrata{padding-bottom:clamp(36px,5vw,72px)}
+.journal-list[id]{scroll-margin-top:110px}
+.journal-section-nav{margin-top:24px;gap:.7rem 1.25rem}
+.journal-series-title{margin:0;padding-top:clamp(32px,4vw,56px);font:400 clamp(2rem,4vw,3.6rem)/1.15 var(--serif);color:var(--wine);overflow-wrap:break-word}
 .journal-entry{display:grid;grid-template-columns:minmax(120px,1fr) minmax(0,3fr);gap:4vw;padding:clamp(36px,5vw,80px) 0;border-bottom:1px solid var(--line)}
 .journal-entry .journal-date{margin:8px 0 0}
-.journal-entry h2{max-width:1000px;margin:0 0 24px;font:400 clamp(2rem,3.2vw,3.6rem)/1.13 var(--serif);letter-spacing:-.025em;hyphens:auto;overflow-wrap:break-word}
-.journal-entry h2 a:hover{color:var(--wine)}
+.journal-entry :is(h2,h3){max-width:1000px;margin:0 0 24px;font:400 clamp(2rem,3.2vw,3.6rem)/1.13 var(--serif);letter-spacing:-.025em;hyphens:auto;overflow-wrap:break-word}
+.journal-entry :is(h2,h3) a:hover{color:var(--wine)}
 .journal-entry p:not(.journal-date){max-width:720px;margin:0 0 28px}
 .journal-read{display:inline-flex;align-items:center;gap:24px;min-height:44px;color:var(--wine);text-decoration:underline;text-underline-offset:6px}
 .journal-read span{font-size:1.4rem}
@@ -46,7 +50,7 @@
   .journal-list{padding:0 5vw 64px}
   .journal-entry{display:block;padding:32px 0 40px}
   .journal-entry .journal-date{margin:0 0 24px}
-  .journal-entry h2{font-size:clamp(1.8rem,6.3vw,3rem)}
+  .journal-entry :is(h2,h3){font-size:clamp(1.8rem,6.3vw,3rem)}
   .journal-text{padding:36px 5vw 48px;font-size:1.0625rem;line-height:1.75}
   .journal-next{margin:0 5vw 36px;display:grid}
   .blog-page footer{grid-template-columns:1fr}
