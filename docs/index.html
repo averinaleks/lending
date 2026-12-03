@@ -13,7 +13,7 @@
   <link rel="canonical" href="https://okoroleva.com/">
   <meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:title" content="Психолог в Астане и онлайн — Ольга Королёва"><meta property="og:description" content="Консультация психолога в Астане. Психоаналитическая терапия онлайн для Москвы и других городов. Ольга Королёва. Сессия — 50 минут, 3500 ₽."><meta property="og:url" content="https://okoroleva.com/"><meta property="og:image" content="https://okoroleva.com/img/og-image-1200.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="1200"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Ольга Королёва, психоаналитически-ориентированный психолог"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Психолог в Астане и онлайн — Ольга Королёва"><meta name="twitter:description" content="Консультация психолога в Астане. Психоаналитическая терапия онлайн для Москвы и других городов. Ольга Королёва. Сессия — 50 минут, 3500 ₽."><meta name="twitter:image" content="https://okoroleva.com/img/og-image-1200.jpg">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" type="image/webp" href="/img/olga-hero-7253.webp" imagesrcset="/img/olga-hero-7253-480.webp 480w, /img/olga-hero-7253-768.webp 768w, /img/olga-hero-7253.webp 1024w" imagesizes="(max-width: 800px) 90vw, 30vw" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" href="/img/olga-hero-7253.webp" imagesrcset="/img/olga-hero-7253-480.webp 480w, /img/olga-hero-7253-768.webp 768w, /img/olga-hero-7253.webp 1024w" imagesizes="(max-width: 800px) 100vw, 30vw" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-cyrillic.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin>
   <link rel="manifest" href="/manifest.webmanifest">
@@ -534,6 +534,97 @@ button,input,select,textarea{font-family:"Manrope",sans-serif}
 
 </style>
   <script src="/assets/js/analytics.js?v=20261110-1" defer></script>
+  <style>
+  .hero-terms, .hero-first { display: none }
+  @media(min-width:801px) {
+    .hero-bottom .hero-intro { order: -1 }
+  }
+  @media(max-width:800px) {
+    .hero {
+      --hero-gutter: clamp(16px, 5vw, 36px);
+      min-height: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+      padding: 20px var(--hero-gutter) 28px;
+    }
+    .hero .hero-kicker {
+      grid-area: 1 / 1;
+      z-index: 1;
+    }
+    .hero .hero-portrait {
+      grid-area: 3 / 1;
+      height: clamp(150px, 51vw, 340px);
+      margin: 0 calc(-1 * var(--hero-gutter));
+      min-height: 0;
+      box-shadow: none;
+    }
+    .hero .hero-portrait img { object-position: 50% 54% }
+    .hero h1 {
+      grid-area: 2 / 1;
+      margin: 0;
+      font-size: clamp(2.25rem, 12.9vw, 4.8rem);
+      line-height: .98;
+    }
+    .hero .hero-mark { top: 32px; right: 6vw; font-size: min(50vw, 21rem) }
+    .hero .hero-bottom {
+      grid-area: 4 / 1;
+      margin: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+    .hero .hero-terms {
+      display: block;
+      margin: 0;
+      font-size: .76rem;
+      line-height: 1.6;
+    }
+    .hero .hero-actions {
+      grid-template-columns: 1fr 1fr;
+      row-gap: 0;
+      column-gap: 12px;
+      margin-top: 12px;
+    }
+    .hero .circle-link, .hero-first { grid-column: 1 / -1 }
+    .hero .circle-link {
+      min-height: 50px;
+      padding: .65rem 1rem;
+    }
+    .hero-first, .hero .hero-actions .secondary-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      color: var(--wine);
+      text-align: center;
+      text-decoration: underline;
+      text-underline-offset: .25em;
+    }
+    .hero-first {
+      font-size: .78rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .hero .hero-actions .secondary-link {
+      border: 0;
+      border-radius: 0;
+      padding: 0;
+      font-size: .78rem;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .hero .hero-actions .secondary-link:hover { background: transparent; color: var(--ink) }
+    .hero .hero-intro {
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      margin-top: 6px;
+      font-size: .94rem;
+      line-height: 1.53;
+    }
+    .hero .hero-intro .hero-role { display: none }
+    .hero .hero-intro-line + .hero-intro-line { margin-top: .55em }
+  }
+</style>
 </head>
 <body><noscript><div><img src="https://mc.yandex.ru/watch/105124237" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -559,10 +650,11 @@ button,input,select,textarea{font-family:"Manrope",sans-serif}
     <section class="hero">
       <div class="hero-kicker">Ольга Королёва · психоаналитически-ориентированный психолог</div>
       <h1>Пространство,<br>где можно<br><em>услышать себя</em></h1>
-      <figure class="hero-portrait"><img src="/img/olga-hero-7253.webp" srcset="/img/olga-hero-7253-480.webp 480w, /img/olga-hero-7253-768.webp 768w, /img/olga-hero-7253.webp 1024w" sizes="(max-width: 800px) 90vw, 30vw" alt="Ольга Королёва, психоаналитически-ориентированный психолог" width="1024" height="1536" decoding="async" fetchpriority="high"></figure>
+      <figure class="hero-portrait"><img src="/img/olga-hero-7253.webp" srcset="/img/olga-hero-7253-480.webp 480w, /img/olga-hero-7253-768.webp 768w, /img/olga-hero-7253.webp 1024w" sizes="(max-width: 800px) 100vw, 30vw" alt="Ольга Королёва, психоаналитически-ориентированный психолог" width="1024" height="1536" decoding="async" fetchpriority="high"></figure>
       <div class="hero-bottom">
+        <p class="hero-terms hero-role">Очно в Астане · онлайн для Москвы и других городов</p>
+        <div class="hero-actions"><a class="circle-link" href="https://t.me/Olgakoroleva05" target="_blank" rel="noopener" aria-label="Записаться в Telegram"><span>Записаться в Telegram</span><b>↗</b></a><a class="hero-first" href="#format">Как проходит первая встреча</a><a class="secondary-link" href="https://wa.me/77711384381" target="_blank" rel="noopener">Записаться в WhatsApp</a><a class="secondary-link max-badge" href="https://max.ru/u/f9LHodD0cOJ2DdXB1vbGdiPbf6K9msdwLauxy3DZAYTGaAmXcBvku1ddNqo" target="_blank" rel="noopener" aria-label="Записаться в MAX">Записаться в MAX</a></div>
         <p class="hero-intro"><span class="hero-role">Очно в Астане · онлайн для Москвы и других городов</span><span class="hero-intro-line">Вы попали на этот сайт, и я задумываюсь: почему?</span><span class="hero-intro-line">Вы пишете мне, и я начинаю думать о вас, а вы — обо мне. Так начинается наша работа.</span></p>
-        <div class="hero-actions"><a class="circle-link" href="https://t.me/Olgakoroleva05" target="_blank" rel="noopener" aria-label="Записаться в Telegram"><span>Записаться в Telegram</span><b>↗</b></a><a class="secondary-link" href="https://wa.me/77711384381" target="_blank" rel="noopener">Записаться в WhatsApp</a><a class="secondary-link max-badge" href="https://max.ru/u/f9LHodD0cOJ2DdXB1vbGdiPbf6K9msdwLauxy3DZAYTGaAmXcBvku1ddNqo" target="_blank" rel="noopener" aria-label="Записаться в MAX">Записаться в MAX</a></div>
       </div>
       <div class="hero-mark" aria-hidden="true">ОК</div>
     </section>
